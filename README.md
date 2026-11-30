@@ -6,7 +6,7 @@
 
 **Description:** CLI program written in Rust that can be used to create wishlist in HTML.
 
-**Version:** 0.3.2
+**Version:** 0.3.3
 
 ## Notes
 
@@ -49,6 +49,11 @@ by making quantity optional. Released Feb. 11, 2026 Evening</dd>
 <dd>
 <p>Minor update that makes sure logic flows as it should for given subcommand and update main dependency.</p>
 <p>Released Nov. 19, 2026</p>
+</dd>
+<dt style="font-weight:bold">0.3.3</dt>
+<dd>
+<p>Minor update that displays import progress.</p>
+<p>Released Nov. 30, 2026</p>
 </dd>
 </dl>
 
