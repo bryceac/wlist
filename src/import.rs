@@ -36,7 +36,8 @@ impl Import {
             }
         };
 
-        for item in items {
+        for (index, item) in items.iter().enumerate() {
+            println!("Importing entry {} of {}", index+1, items.len());
             update_or_add_item(&self.file_path, &item);
         }
     }
